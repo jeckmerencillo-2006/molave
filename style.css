@@ -103,7 +103,7 @@ nav a.active {
   color: var(--white);
   /* dark layer on top of the photo so the text is readable */
   background: linear-gradient(rgba(16, 47, 60, 0.6), rgba(16, 47, 60, 0.6)),
-              url("../images/hero.jpg") center / cover;
+              url("hero.jpg") center / cover;
 }
 
 .hero h1,
