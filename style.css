@@ -1,3 +1,4 @@
+
 /* MOLAVE - one stylesheet for all five pages */
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600&display=swap");
 
@@ -35,7 +36,9 @@ h1 { font-size: 48px; }
 h2 { font-size: 32px; }
 h3 { font-size: 22px; }
 
-p { margin-bottom: 16px; }
+p {
+  margin-bottom: 16px;
+}
 
 img {
   display: block;
@@ -101,9 +104,13 @@ nav a.active {
   justify-content: center;
   align-items: flex-start;
   color: var(--white);
-  /* dark layer on top of the photo so the text is readable */
-  background: linear-gradient(rgba(16, 47, 60, 0.6), rgba(16, 47, 60, 0.6)),
-              url("hero.jpg") center / cover;
+
+  background:
+    linear-gradient(
+      rgba(16, 47, 60, 0.6),
+      rgba(16, 47, 60, 0.6)
+    ),
+    url("images/hero.jpg") center / cover no-repeat;
 }
 
 .hero h1,
@@ -145,21 +152,27 @@ nav a.active {
   margin-top: 12px;
 }
 
-.hero-links .text-link { color: var(--white); }
+.hero-links .text-link {
+  color: var(--white);
+}
 
 .text-link {
   color: var(--ocean);
   font-weight: 500;
 }
 
-.text-link:hover { color: var(--seafoam); }
+.text-link:hover {
+  color: var(--seafoam);
+}
 
 /* ---------- 6. Sections ---------- */
 section {
   padding: 70px 8%;
 }
 
-.center { text-align: center; }
+.center {
+  text-align: center;
+}
 
 .two-columns {
   display: grid;
@@ -173,7 +186,9 @@ section {
   border-radius: 10px;
 }
 
-.sand-section { background: var(--sand); }
+.sand-section {
+  background: var(--sand);
+}
 
 .sand-section .button {
   background: var(--ocean);
@@ -201,9 +216,13 @@ section {
   box-shadow: 0 12px 24px rgba(16, 47, 60, 0.15);
 }
 
-.card img { aspect-ratio: 4 / 3; }
+.card img {
+  aspect-ratio: 4 / 3;
+}
 
-.card div { padding: 22px; }
+.card div {
+  padding: 22px;
+}
 
 /* ---------- 8. Mission and vision ---------- */
 .mission {
@@ -305,7 +324,9 @@ footer {
   padding: 50px 8% 24px;
 }
 
-footer .logo small { color: var(--seafoam); }
+footer .logo small {
+  color: var(--seafoam);
+}
 
 footer .logo {
   color: var(--white);
@@ -316,7 +337,9 @@ footer nav {
   margin: 20px 0;
 }
 
-footer nav a { color: var(--white); }
+footer nav a {
+  color: var(--white);
+}
 
 footer nav a:hover {
   color: var(--seafoam);
@@ -339,8 +362,13 @@ footer nav a:hover {
 
 /* ---------- 14. Mobile ---------- */
 @media (max-width: 650px) {
-  h1 { font-size: 36px; }
-  h2 { font-size: 27px; }
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 27px;
+  }
 
   header {
     flex-direction: column;
